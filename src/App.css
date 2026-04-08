@@ -1,0 +1,33 @@
+.container {
+  text-align: center;
+  font-family: Arial;
+  margin-top: 40px;
+}
+
+.players {
+  margin-bottom: 20px;
+}
+
+.moves,
+.scores {
+  margin: 10px 0;
+}
+
+.result h2 {
+  color: green;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.reset {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: red;
+  color: white;
+  border: none;
+}
